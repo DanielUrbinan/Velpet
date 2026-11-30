@@ -371,7 +371,7 @@ main {
 }
 .slider {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1500px;
   animation: slide 0.5s 1 ease both;
 }
 @keyframes slide {
@@ -443,7 +443,7 @@ main {
 }
 .products-container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1500px;
   display: flex;
   justify-content: center;
   flex-direction: column;
@@ -639,8 +639,11 @@ main {
 }
 
 .aboutVelpet {
-  margin-top: clamp(20px, 2vw, 30px);
+  display: flex;
+  justify-content: center;
+  margin: clamp(20px, 2vw, 30px) auto 0;
   width: 100%;
+  max-width: 1500px;
   height: clamp(360px, 50vh, 520px);
   position: relative;
   animation: about 0.5s both ease;
@@ -763,6 +766,8 @@ main {
 /*NEEDS*/
 .needs {
   width: 100%;
+  max-width: 1500px;
+  margin: auto;
   min-height: 100dvh;
   background-color: #fff;
 }
@@ -1466,6 +1471,26 @@ footer {
   .need-4 .need-img-container {
     scale: 1;
     top: auto;
+  }
+  .need-1 .need-img-container {
+    right: -14%;
+    top: 10%;
+    scale: 0.9;
+  }
+  .need-2 .need-img-container {
+    right: -14%;
+    top: 23%;
+    scale: 0.8;
+  }
+  .need-3 .need-img-container {
+    right: -13%;
+    top: 18%;
+    scale: 0.8;
+  }
+  .need-4 .need-img-container {
+    right: -11%;
+    top: 20%;
+    scale: 0.75;
   }
   .footer-grid {
     grid-template-columns: 1.3fr 1fr;

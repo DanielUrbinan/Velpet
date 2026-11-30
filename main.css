@@ -127,7 +127,7 @@ header {
   background-size: cover;
   background-position: start;
   border-radius: 170px;
-  left: 5%;
+  left: calc(50% - 700px);
   top: 20%;
   background-repeat: none;
   animation: appear 0.7s 0.2s 1 both ease;
