@@ -60,6 +60,9 @@ header {
 .nav-item:hover {
   background-color: #0004;
 }
+.nav-elements .nav-mobile {
+  display: none;
+}
 
 .item-logo {
   margin-right: auto;
@@ -1411,6 +1414,12 @@ footer {
 @media screen and (max-width: 700px) {
   .nav-item {
     font-size: 13px;
+  }
+  .nav-elements .nav-mobile {
+    display: block;
+  }
+  .nav-elements .nav-desktop {
+    display: none;
   }
   .container {
     display: none;
