@@ -80,6 +80,10 @@
             </div>
             <ul class="shopping_elements">
               <li class="shop-orders"><h3>Your orders</h3></li>
+              <li class="cart-total">
+                <span>Total</span>
+                <strong class="cart-total-value">$0.00</strong>
+              </li>
             </ul>
           </div>
           <button class="material-symbols-outlined button-menu" type="button">
@@ -95,12 +99,12 @@
               >arrow_drop_down</span
             >
             <ul class="subcategorys sub-dog">
-              <li><a href="#">Toys</a></li>
-              <li><a href="#">Food</a></li>
-              <li><a href="#">dishes of food</a></li>
-              <li><a href="#">dishes of water</a></li>
-              <li><a href="#">dog beds</a></li>
-              <li><a href="#">dog clothes</a></li>
+              <li><a href="#" data-category="toys">Toys</a></li>
+              <li><a href="#" data-category="feed">Feed</a></li>
+              <li><a href="#" data-category="bowls">dishes of food</a></li>
+              <li><a href="#" data-category="bowls">dishes of water</a></li>
+              <li><a href="#" data-category="beds">dog beds</a></li>
+              <li><a href="#" data-category="clothes">dog clothes</a></li>
             </ul>
           </li>
           <li class="category-elements cat">
@@ -109,18 +113,18 @@
               >arrow_drop_down</span
             >
             <ul class="subcategorys sub-cat">
-              <li><a href="#">Toys</a></li>
-              <li><a href="#">Food</a></li>
-              <li><a href="#">dishes of food</a></li>
-              <li><a href="#">dishes of water</a></li>
-              <li><a href="#">cat beds</a></li>
-              <li><a href="#">cat clothes</a></li>
-              <li><a href="#">cat litter</a></li>
+              <li><a href="#" data-category="toys">Toys</a></li>
+              <li><a href="#" data-category="feed">Feed</a></li>
+              <li><a href="#" data-category="bowls">dishes of food</a></li>
+              <li><a href="#" data-category="bowls">dishes of water</a></li>
+              <li><a href="#" data-category="beds">cat beds</a></li>
+              <li><a href="#" data-category="clothes">cat clothes</a></li>
+              <li><a href="#" data-category="litter">cat litter</a></li>
             </ul>
           </li>
           <li class="category-elements city">
             <span class="material-symbols-outlined category-icon">map</span>
-            Select your City
+            <span class="selected-city">Select your City</span>
             <ul class="subcategorys sub-city">
               <li><a href="#">Chicago, Illinois</a></li>
               <li><a href="#">Seattle, Washington</a></li>
@@ -136,7 +140,7 @@
     </header>
     <div class="overlay"></div>
     <main>
-      <section class="body">
+      <section id="body" class="body">
         <div class="slider">
           <div class="slider-viewport">
             <div class="slides">
@@ -161,42 +165,188 @@
           <div class="text">
             <h2>Everything your pet loves</h2>
             <p>You will find the best products for the care of your pets</p>
+            <div class="filter-context">
+              <div class="breadcrumbs"></div>
+              <div class="active-filters"></div>
+            </div>
           </div>
-          <div class="products-list">
-            <div class="product">
-              <div class="product_img-container">
-                <img
-                  class="product_img"
-                  src="%BASE_URL%Products/dog_feed.png"
-                />
-              </div>
-              <div class="product-information">
-                <h3 class="product_name">Dog feed by Purina</h3>
-                <p class="product_price">$17.30</p>
-                <div class="product-amount">
-                  <button class="info">1.5 lbs</button>
-                  <button class="info">3 lbs</button>
-                  <button class="info">4.5 lbs</button>
-                </div>
-                <div class="product-quantity">
-                  <button type="button" class="quantity-minus">-</button>
-                  <span class="quantity-number">1</span>
-                  <button type="button" class="quantity-plus">+</button>
-                </div>
-                <div class="warning-container">
-                  <p class="warning">You must select a size</p>
-                </div>
-                <div class="submit">
-                  <button type="button" class="button-submit">
-                    <span>Add</span>
+          <div class="product-viewport">
+            <div class="products-list"></div>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="aboutVelpet">
+        <div class="about-container">
+          <span class="material-symbols-outlined about-paw">pets</span>
+          <div class="background-pet">
+            <div class="about-img-container">
+              <img class="about-img" src="shop-decoration.png" />
+              <img class="about-img img-2" src="shop-decoration2.png" />
+            </div>
+          </div>
+          <div class="about-info">
+            <h2>VELPET</h2>
+            <span>Everything your pet needs, all in one place.</span>
+            <p>
+              Velpet is a pet-care e-commerce brand created to make everyday
+              shopping simple, practical, and enjoyable for pet owners. The
+              store brings together food, toys, beds, accessories, and essential
+              care products for dogs and cats in one friendly digital
+              experience. Its identity combines convenience, playful design, and
+              a strong focus on pet well-being, helping owners quickly find the
+              right products while enjoying a modern, easy-to-use shopping
+              experience.
+            </p>
+            <ul class="about-tasks">
+              <li class="task">
+                <span class="material-symbols-outlined">sell</span>Wide
+                selection for dogs & cats
+              </li>
+              <li class="task">
+                <span class="material-symbols-outlined"
+                  >delivery_truck_speed</span
+                >Fast & reliable delivery
+              </li>
+              <li class="task">
+                <span class="material-symbols-outlined">pets</span>Trusted pet
+                care
+              </li>
+              <li class="task">
+                <span class="material-symbols-outlined">favorite</span>Designed
+                for pet lovers
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="needs" class="needs">
+        <div class="need-container">
+          <div class="needs-title">
+            <h2>Shop by Their Needs</h2>
+            <span>Find the rigth products for your pet's everyday life</span>
+          </div>
+          <div class="needs-filters">
+            <div class="need need-1">
+              <div class="need-info">
+                <span class="material-symbols-outlined">pet_supplies</span>
+                <div class="need-info-specific">
+                  <h2 class="need-subtitle">Playtime Essentials</h2>
+                  <p>Toys for endless energy and fun.</p>
+                  <button
+                    class="need-button"
+                    data-pet="dog"
+                    data-category="toys"
+                  >
+                    Shop Toys
+                    <span class="material-symbols-outlined">arrow_forward</span>
                   </button>
                 </div>
+              </div>
+              <div class="need-img-container">
+                <img src="need-decoration.png" class="need-img" />
+              </div>
+            </div>
+            <div class="need need-2">
+              <div class="need-info">
+                <span class="material-symbols-outlined">bed</span>
+                <div class="need-info-specific">
+                  <h2 class="need-subtitle">Cozy Sleep</h2>
+                  <p>Comfortable beds for better rest.</p>
+                  <button
+                    class="need-button"
+                    data-pet="cat"
+                    data-category="beds"
+                  >
+                    Shop Beds
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+              <div class="need-img-container">
+                <img src="need-decoration2.png" class="need-img" />
+              </div>
+            </div>
+            <div class="need need-3">
+              <div class="need-info">
+                <span class="material-symbols-outlined">washoku</span>
+                <div class="need-info-specific">
+                  <h2 class="need-subtitle">Everyday Nutrition</h2>
+                  <p>Quality food for a healthy, happy life.</p>
+                  <button
+                    class="need-button"
+                    data-pet="dog"
+                    data-category="feed"
+                  >
+                    Shop Feed<span class="material-symbols-outlined"
+                      >arrow_forward</span
+                    >
+                  </button>
+                </div>
+              </div>
+              <div class="need-img-container">
+                <img src="need-decoration3.png" class="need-img" />
+              </div>
+            </div>
+            <div class="need need-4">
+              <div class="need-info">
+                <span class="material-symbols-outlined">checkroom</span>
+                <div class="need-info-specific">
+                  <h2 class="need-subtitle">Grooming & Care</h2>
+                  <p>Essentials for a clean, comfortable and happy pet.</p>
+                  <button
+                    class="need-button"
+                    data-pet="cat"
+                    data-category="clothes"
+                  >
+                    Shop Care<span class="material-symbols-outlined"
+                      >arrow_forward</span
+                    >
+                  </button>
+                </div>
+              </div>
+              <div class="need-img-container">
+                <img src="need-decoration4.png" class="need-img" />
               </div>
             </div>
           </div>
         </div>
       </section>
     </main>
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Velpet</h2>
+          <p>Products made with care to enhance the life of your pet.</p>
+        </div>
+
+        <div class="footer-links">
+          <nav class="footer-nav" aria-label="Footer">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#body">Home</a></li>
+              <li><a href="#about">About us</a></li>
+              <li><a href="#needs">Needs</a></li>
+            </ul>
+          </nav>
+          <div class="footer-social">
+            <h3>Follow us</h3>
+            <ul>
+              <!-- cambia los # por tus enlaces reales -->
+              <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="#" target="_blank" rel="noopener">TikTok</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-word" aria-hidden="true">VELPET</div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Velpet. All rights reserved.</span>
+        <span>Made with care</span>
+      </div>
+    </footer>
   </body>
   <script type="module" src="velpet.mjs"></script>
 </html>
