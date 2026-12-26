@@ -112,7 +112,7 @@ brand presentation.
 
 # 02. E-commerce Website
 
-![Velpet E-commerce Website](./screenshots/ecommerce.webp)
+![Velpet E-commerce Website](./screenshots/ecommerce.webp.webp)
 
 The e-commerce experience was designed to provide pet owners
 with a welcoming and intuitive environment for discovering
