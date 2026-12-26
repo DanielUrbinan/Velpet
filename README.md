@@ -18,6 +18,11 @@ shopping experience.
 
 Velpet consists of two interconnected experiences.
 
+## Dataset Information
+
+This project uses an educational dataset representing a fictional
+business scenario.
+
 - **Brand Presentation** — An interactive introduction to the
   brand through 3D models, animations, and visual storytelling.
 - **E-commerce Website** — A responsive shopping interface
